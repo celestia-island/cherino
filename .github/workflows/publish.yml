@@ -47,7 +47,7 @@ jobs:
   #    (versioning-audit B2, 2026-11-04). Pinned devtools ref per H14.
   semver-checks:
     name: Semver API diff (published crates)
-    uses: celestia-island/celestia-devtools/.github/workflows/semver-checks.yml@ff571025fd669a3474446c7b7bb6fe29f5153336
+    uses: celestia-island/celestia-devtools/.github/workflows/semver-checks.yml@0928033c24627c5f75b8fdb18e6657e681637046
     with:
       runs-on-json: '["self-hosted", "linux", "x64", "local"]'
 

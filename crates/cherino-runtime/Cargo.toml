@@ -12,14 +12,14 @@ categories = ["os::linux-apis"]
 publish = true
 
 [dependencies]
-cherino = { path = "../cherino", version = "0.2", default-features = false }
+cherino = { path = "../cherino", version = "^0.2", default-features = false }
 # Read-only archive pre-scan (tar-validate, 2026-11-15): iterate members
 # WITHOUT extracting, so hostile names/links are rejected before GNU tar
 # ever sees them. flate2 ships the pure-Rust miniz_oxide backend by default.
 flate2 = "^1"
 tar = "^0.4"
 async-trait = "^0.1"
-jiff = "1"
+jiff = "^1"
 reqwest = { version = "^0.13", default-features = false, features = [
     "json",
     "rustls-no-provider",
